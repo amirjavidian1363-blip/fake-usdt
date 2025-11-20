@@ -1,0 +1,8 @@
+{
+  "name": "Fake Tether USD",
+  "symbol": "fUSDT",
+  "decimals": 6,
+  "description": "An educational fake USDT token for Nile Testnet",
+  "image": "https://bafybeidnrsjp6lp4fsjbmiek4gbkdihfalklbd64bzozy2mmnkxzksd7ta.ipfs.dweb.link?filename=logo.png",
+  "contractAddress": "TRDZ7adS8R4Vjv7GsJKvx5SRVoFA3jKxRy"
+}
